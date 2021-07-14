@@ -15,7 +15,9 @@ pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-
 git clone https://github.com/Llennpie/Saturn.git
 cd Saturn
 ```
-Copy an unmodified, vanilla ROM into the repo's directory and rename it to `baserom.us.z64`. Then run:
+Copy an unmodified, vanilla ROM into the repo's directory and rename it to `baserom.us.z64`.
+
+*Note that MSYS2's folders are different than Windows. You can run `pwd -W` to get Saturn's directory on your computer.*
 ```
 make
 ```
