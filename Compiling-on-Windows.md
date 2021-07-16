@@ -1,6 +1,8 @@
 ## Set up MSYS2
 Compiling on Windows requires [MSYS2](https://www.msys2.org/). Download it and launch the `MINGW64` executable (`MINGW32`/32-bit is untested).
 
+***Do not launch standard MSYS2. Search "MINGW" in the start menu and choose 64-bit.***
+
 Enter `pacman -Syuu` in the prompt and hit Enter. Press `Y` when it asks if you want to update packages. This updates the packages to their latest versions.
 
 ## Dependencies
