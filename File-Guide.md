@@ -9,6 +9,8 @@ So, where is everything, anyway?
 [WINDOWS]  %APPDATA%/Roaming/v64saturn/
 [LINUX]    ~/.local/share/v64saturn/
 ```
+*You can get a 100% save file [here](https://cdn.discordapp.com/attachments/864636093651484672/864997798829883412/sm64_save_file.bin).*
+
 **Build folder paths**
 ```
 Custom Textures:    build/us_pc/res
