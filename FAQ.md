@@ -30,6 +30,8 @@ The most common questions answered.
 
     ```
     git pull
+    git reset --hard origin/machinima
+    git pull
     make
     ```
     If you didn't delete the `build/` folder or repository, updating should only take about 10-15 seconds.
