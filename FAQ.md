@@ -9,20 +9,20 @@ The most common questions answered.
   - By default, the control scheme is:
     
     ```
-    (A) = X
-    (B) = C
-    (Z) = Z
-    START = Enter
-    [R] = E
-    [L] = Q
+    (A) = L
+    (B) = ,
+    (Z) = K
+    START = Space
+    [R] = Right Shift
+    [L] = Left Shift
 
-    Analog Stick = Arrow Keys
-    C-Stick = WASD
+    Analog Stick = WASD
+    C-Stick = Arrow Keys
 
     Fullscreen = Left Alt + Enter
     ```
 
-    This can be reversed back to sm64ex's control scheme using the build flag `PJ64_CONTROLS` (`make PJ64_CONTROLS=0`). You may have to delete your build folder and `sm64config.txt` in your [config filepath](https://github.com/Llennpie/Saturn/wiki/File-Guide).
+    This can be changed in Options > Controls. By default, they are the same as any other PC port mod.
 
 - **How do I update Saturn?**
 
