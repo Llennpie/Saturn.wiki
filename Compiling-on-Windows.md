@@ -1,7 +1,9 @@
+If you've already done all this before and want to update Saturn, see the [FAQ](../FAQ).
+
 ## Set up MSYS2
 Compiling on Windows requires [MSYS2](https://www.msys2.org/). Download it and launch the `MINGW64` executable (`MINGW32`/32-bit is untested).
 
-***Do not launch standard MSYS2. Search "MINGW" in the start menu and choose 64-bit.***
+***Do not launch standard MSYS2. Search "MINGW" in the start menu and choose 64-bit.  It has a blue icon.***
 
 Enter `pacman -Syuu` in the prompt and hit Enter. Press `Y` when it asks if you want to update packages. This updates the packages to their latest versions.
 
@@ -19,7 +21,7 @@ cd Saturn
 ```
 Copy an unmodified, vanilla ROM into the repo's directory and rename it to `baserom.us.z64`.
 
-*Note that MSYS2's folders are different than Windows. You can run `pwd -W` to get Saturn's directory on your computer.*
+*Note that MSYS2's folders are different than Windows. You can run `explorer .` to open Saturn's directory on your computer.*
 ```
 make
 ```
