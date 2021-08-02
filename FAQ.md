@@ -20,9 +20,14 @@ The most common questions answered.
     C-Stick = Arrow Keys
 
     Fullscreen = Left Alt + Enter
+    Show Menu = Q / F12
+
+    Freeze Camera = F
+    Change Eye State = G
+    Play Animation = H
     ```
 
-    This can be changed in Options > Controls. By default, they are the same as any other PC port mod.
+    This can be changed in Options. By default, they are the same as any other PC port mod.
 
 - **How do I update Saturn?**
 
