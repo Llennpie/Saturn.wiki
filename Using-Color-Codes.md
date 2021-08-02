@@ -16,6 +16,16 @@ Saturn will then ask you for a GS code. Simply paste a color code in and press e
 
 ***
 
+### Editing Textures
+
+Yup, that's right! Just like other models, the textures of your color codes can be edited too. This is specific to each color code, so you can have different textures for different characters (for example, one character has evil red eyes instead).
+
+Your color codes are stored at `dynos/packs/<character_name>/`. Inside the model folder, you should see a file named `mario_geo.bin` and a folder named `mario/`. You can edit any of the textures inside `mario/` *but keep the filenames the same*.
+
+When finished, make sure you delete `mario_geo.bin`. This is a cached file and must be deleted in order to reload textures. It's recreated whenever the game launches, so you'll have to do it each time. See below for what this file is used for.
+
+***
+
 ### Sharing DynOS Models
 
 When loaded, DynOS models (color codes included) cache model data and textures to `dynos/packs/<model_name>/mario_geo.bin`. Whenever the model is edited, this file must be deleted each time to reload changes.
