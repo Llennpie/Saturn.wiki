@@ -27,8 +27,9 @@ After editing textures or model data, you will have to delete mario_geo.bin to r
 
 In case you lost where your Saturn repo is on Windows, type `pwd -W` in MSYS2 to find it. It's typically located in:
 ```
-C:\msys2\home\<username>\
+C:/msys2/home/<username>/
 ```
+You can also type `explorer .` to open a file explorer window in the current directory.
 
 ***
 
