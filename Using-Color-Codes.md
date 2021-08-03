@@ -6,7 +6,11 @@ Straight out of M64MM2.
 
 Saturn uses DynOS's live model loading for both character models *and* color codes. I've placed a tool in `tools/` that converts GameShark (GS) color codes to a format that Saturn can read. The tool will handle all the tricky stuff on its own, but here's the basic usage.
 
-From Saturn's root directory:
+Go to Saturn's root directory:
+```
+cd C:/your/pc/path/to/Saturn
+```
+Use the script (replace `<character_name>` with your CC's name):
 ```
 python3 ./tools/dynos_cc.py <character_name>
 ```
