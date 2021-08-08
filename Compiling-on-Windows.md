@@ -1,5 +1,5 @@
 **As of version 1.13.0 (Aug 2 2021), Saturn has been added to [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/)!**<br>
-**This method is no longer required and should only be used if you know what you're doing. You will still need the MSYS2 terminal to create colour codes.**
+**This method is no longer required and should only be used if you know what you're doing. You will still need the MSYS2 terminal to [create colour codes](Using-Color-Codes).**
 
 If you've already done all this before and want to update Saturn, see the [FAQ](FAQ).
 
