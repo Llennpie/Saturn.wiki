@@ -30,11 +30,11 @@ When finished, make sure you delete `mario_geo.bin`. This is a cached file and m
 
 ***
 
-### Sharing DynOS Models
+### Cache
 
-When loaded, DynOS models (color codes included) cache model data and textures to `dynos/packs/<model_name>/mario_geo.bin`. Whenever the model is edited, this file must be deleted each time to reload changes.
+When loaded, DynOS models (color codes included) cache model data and textures to `dynos/packs/<model_name>/mario_geo.bin`. This greatly improves loading speeds especially for high quality model packs such as Render96.
 
-This file, however, can be shared alone *without* requiring the `mario/` folder. This means that you can share the model while keeping important assets such as textures off-limits from editing. This isn't perfect, so you shouldn't put 100% trust into it, but it's convenient nonetheless.
+Whenever the model is edited or textures are changed, this file must be deleted each time to reload changes.
 
 ***
 
