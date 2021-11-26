@@ -14,7 +14,8 @@ So, where is everything, anyway?
 **Build folder paths**
 ```
 Custom Textures:    build/us_pc/res
-Custom Models/CCs:  build/us_pc/dynos/packs
+Custom Models:      build/us_pc/dynos/packs
+Color Codes:        build/us_pc/dynos/colorcodes
 
 ------
 
