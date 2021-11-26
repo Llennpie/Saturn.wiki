@@ -1,7 +1,6 @@
 ## Editing Textures
 
-This is for editing game textures or loading texture packs.<br>
-For editing textures on color codes or models, see the guide [here](Using-Color-Codes).
+This is for editing game textures or loading texture packs.
 
 ***
 
