@@ -6,7 +6,7 @@ The most common questions answered.
 
 - **What are the default controls?**
 
-  - By default, the control scheme is:
+  - A controller is recommended to use Saturn, but not required. By default, the keyboard controls are:
     
     ```
     (A) = L
@@ -17,59 +17,27 @@ The most common questions answered.
     [L] = Left Shift
 
     Analog Stick = WASD
-    C-Stick = Arrow Keys
+    C-Buttons = Arrow Keys
 
     Fullscreen = Left Alt + Enter
-    Show Menu = Q / F12
+    Show Menu = F1
 
-    Freeze Camera = F
-    Change Eye State = G
-    Play Animation = H
+    Toggle Machinima Camera = F
     ```
 
-    These can be changed in Options. By default, they are the same as any other PC port mod.
+  - You can control the machinima camera using R (Right Shift) and the C-Buttons (Arrow Keys). L (Left Shift) and the C-Buttons control up/down movement.
 
-- **How do I update Saturn?**
+- **How do I edit my controls?**
 
-  - From Saturn's directory, you can pull the latest changes using:
+  - Currently, we haven't implemented a controls editor yet. You can edit it manually in the config file (see path [here](https://github.com/Llennpie/Saturn/wiki/File-Guide)) and/or copy the control values over from sm64ex.
 
-    ```
-    git pull
-    git reset --hard origin/machinima
-    git pull
-    make
-    ```
-    If you didn't delete the `build/` folder or repository, updating should only take about 10-15 seconds.
+- **"Virus detected" on Windows??**
+
+  - Sometimes _Moon Edition_ raises a false positive in Windows Defender. We're not completely sure why yet, but it's likely because of the _Discord Rich Presence_ DLL file. You can set an exception for this in Defender, or briefly disable the antivirus while Saturn downloads.
 
 - **Where are Saturn's files?**
 
   - See the [File Guide](https://github.com/Llennpie/Saturn/wiki/File-Guide).
-
-- **Can I move Saturn's exe somewhere else?**
-
-  - Yes, you can! You'll need these files too:
-
-    ```
-    [WINDOWS]
-
-    saturn.us.f3dex2e.exe
-    libdiscord-rpc.dll
-    res/
-    dynos/
-
-    [LINUX]
-
-    saturn.us.f3dex2e
-    libdiscord-rpc.so
-    res/
-    dynos/
-    ```
-    I suggest copying instead of moving, so you can still update/recompile from MSYS2 without waiting.<br>
-    *Also note that sharing the exe is still considered piracy, just like sharing a ROM file.*
-
-- **Why are my color code textures not changing?**
-
-  - When a color code is loaded, DynOS caches it to make the game load faster the next time. If you want to reload your color code, simply delete `mario_geo.bin` under `build/us_pc/dynos/packs/<color_code>/mario_geo.bin` and relaunch the game.
 
 - **Will you ever add ___________ ?**
 
