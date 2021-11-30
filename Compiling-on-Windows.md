@@ -1,5 +1,5 @@
 **As of version 1.13.0 (Aug 2 2021), Saturn has been added to [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/)!**<br>
-**This method is no longer required and should only be used if you know what you're doing.**
+**This method of compiling is no longer required and should only be used if you know what you're doing.**
 
 ## Set up MSYS2
 Compiling on Windows requires [MSYS2](https://www.msys2.org/). Download it and launch the `MINGW64` executable (`MINGW32`/32-bit is untested).
@@ -17,7 +17,7 @@ pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-
 
 ## Building
 ```
-git clone https://github.com/Llennpie/Saturn.git
+git clone https://github.com/Llennpie/Saturn
 cd Saturn
 ```
 Copy an unmodified, vanilla ROM into the repo's directory and rename it to `baserom.us.z64`.
