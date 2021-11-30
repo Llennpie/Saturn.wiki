@@ -1,26 +1,14 @@
 ## Dependencies
-This guide has been tested with 64-bit targets only. For 32-bit (untested), go [here](https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Linux).
+This guide has been tested with _Ubuntu 20.04_ only. For dependencies of other platforms, go [here](https://github.com/sm64pc/sm64ex/wiki/Compiling-on-Linux). You will also need _curl_.
 
 **Ubuntu**
 ```
-sudo apt install build-essential git python3 libglew-dev libsdl2-dev
-```
-**Fedora**
-```
-sudo dnf install make gcc python3 glew-devel SDL2-devel
-```
-**Arch Linux**
-```
-sudo pacman -S base-devel python sdl2 glew
-```
-**Void Linux**
-```
-sudo xbps-install -S base-devel python3 SDL2-devel glew-devel
+sudo apt install build-essential git python3 libglew-dev libsdl2-dev curl
 ```
 
 ## Building
 ```
-git clone https://github.com/Llennpie/Saturn.git
+git clone https://github.com/Llennpie/Saturn
 cd Saturn
 ```
 Copy an unmodified, vanilla ROM into the repo's directory and rename it to `baserom.us.z64`. Then run:
