@@ -35,9 +35,22 @@ The most common questions answered.
 
   - Sometimes _Moon Edition_ raises a false positive in Windows Defender. We're not completely sure why yet, but it's likely because of the _Discord Rich Presence_ DLL file. You can set an exception for this in Defender, or briefly disable the antivirus while Saturn downloads.
 
-- **Where are Saturn's files?**
+- **How do I hide the top menu bar?**
 
-  - See the [File Guide](https://github.com/Llennpie/Saturn/wiki/File-Guide).
+  - In _Moon Edition_, the game window's default resolution is `1280 x 768`. This is 720p, with 48px of extra height. This allows the window to be slid up (in a recording software or in post-editing) and the menu bar to be hidden.
+  - This can easily be done with [OBS](https://obsproject.com/) *(recommended)* or in a video-editing software such as [VEGAS Pro](https://www.vegascreativesoftware.com/ca/vegas-pro/).
+
+- **Can I use FRAPS to record?**
+
+  - FRAPS is outdated software and is likely unsupported on Saturn. *This is out of our control.* FRAPS itself hasn't been updated in nearly 10 years, so it's unlikely they will ever update it to work on newer software. If you are looking for lossless recordings, *OBS* should be able to do that just as well.
+
+- **Is there a 120 star save file for Saturn?**
+
+  - Yes! Check out the [File Guide](https://github.com/Llennpie/Saturn/wiki/File-Guide).
+
+- **Can I contribute?**
+
+  - Yes, feel free to submit a PR at any time or join my *Discord* below to get in contact with me. I want to make Saturn the best machinima software it can be, so please reach out if you'd like to contribute in any way!
 
 - **Will you ever add ___________ ?**
 
