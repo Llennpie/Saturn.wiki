@@ -1,5 +1,3 @@
-## File Guide
-
 So, where is everything, anyway?
 
 ***
