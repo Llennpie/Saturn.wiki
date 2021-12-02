@@ -1,5 +1,3 @@
-## Using Addons
-
 This guide will explain how to use texture packs.
 
 ***
