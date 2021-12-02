@@ -1,5 +1,3 @@
-## FAQ
-
 The most common questions answered.
 
 ***
