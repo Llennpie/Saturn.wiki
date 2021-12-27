@@ -1,5 +1,3 @@
-## Using Color Codes
-
 Straight out of M64MM2.
 
 ***
