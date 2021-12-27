@@ -21,6 +21,7 @@ The most common questions answered.
     Show Menu = F1
 
     Toggle Machinima Camera = F
+    Play Selected Animation = G
     ```
 
   - You can control the machinima camera using R (Right Shift) and the C-Buttons (Arrow Keys). L (Left Shift) and the C-Buttons control up/down movement.
@@ -56,4 +57,4 @@ The most common questions answered.
 
 - **My question isn't listed. Where can I ask for help?**
 
-  - I have a Discord server [here](https://discord.gg/rGqREG2kYv). You can ask for help in the `#saturn` channel, and I'll try to reply ASAP. I also post Saturn updates, news, previews and more.
+  - I have a [*Discord* server](https://discord.gg/rGqREG2kYv). You can ask for help in the `#saturn` channel, and I'll try to reply ASAP. I also post Saturn updates, news, previews and more.
