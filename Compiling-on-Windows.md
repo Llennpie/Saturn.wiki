@@ -1,6 +1,3 @@
-**As of version 1.13.0 (Aug 2 2021), Saturn has been added to [sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/)!**<br>
-**This method of compiling is no longer required and should only be used if you know what you're doing.**
-
 ## Set up MSYS2
 Compiling on Windows requires [MSYS2](https://www.msys2.org/). Download it and launch the `MINGW64` executable (`MINGW32`/32-bit is untested).
 
