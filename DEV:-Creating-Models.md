@@ -45,6 +45,23 @@ In order to be identified by Saturn, each *CometSPARK* model **must have** `CmtS
 
 *A model named `CmtSPARK Mario` has been shipped with Saturn as an example.*
 
+### Adding Extra Eye States
+Saturn makes use of Mario's 4 unused eye states as custom facial expressions. Model authors can specify which material/texture is swapped.
+
+First, create a separate material for each eye expression. There are 8 max - **open (blink)**, **half (blink)**, **closed (blink)**, **left**, **right**, **up**, **down**, and **dead**.
+
+![image](https://user-images.githubusercontent.com/44985633/160030138-ae2879e7-bfc0-4a64-8942-8a507eb6fa08.png)
+
+Next, enter *Pose Mode** and highlight the `000-switch.001` bone (see below image).
+
+![image](https://user-images.githubusercontent.com/44985633/160030419-9b219bf6-b484-4691-a552-a4eebee57901.png)
+
+You can now set material overrides for each switch option (e.g. Switch Option 3 is **left**, we overwrite Mario's neutral expression with the material we defined earlier).
+
+![image](https://user-images.githubusercontent.com/44985633/160030562-a4743fb0-1c1b-462f-b2f6-7f113ce2ee25.png)
+
+*See the below section for information on how to allow users to edit these defined eye textures.*
+
 ### Adding Customizable Textures
 To export textures alongside a Saturn model, navigate to **Fast64** -> **F3D Global Settings** and enable **Save Textures**.
 
@@ -59,3 +76,10 @@ And finally, before exporting, verify that **Save texture.inc.c separately** is 
 ![](https://cdn.discordapp.com/attachments/956698449871519765/956705464261959730/unknown.png)
 
 Exported models should now contain editable PNG textures. Note that after each model/texture edit, the `mario_geo.bin` file must be deleted (and Saturn relaunched) to reset the cached modeldata.
+
+![](https://media.discordapp.net/attachments/956698449871519765/956705796538892288/unknown.png)
+
+### Protecting Models
+The `mario_geo.bin` file may be distributed without needing to include `mario/` folder. This file contains pre-cached model data, which restricts it from editing. In a way, this allows model authors to "protect" their models from being modified directly.
+
+**NOTE:** If you have copyrighted/vanilla textures in your model, it ***WILL STILL BE*** included in the `mario_geo.bin` file. Be careful on distributing them publicly! (gg Nintendo)
