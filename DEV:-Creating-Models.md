@@ -1,0 +1,61 @@
+This guide will explain the fundamentals of creating a Saturn-compatible model, as well as adding color code and/or *[CometSPARK](https://github.com/projectcomet64/SPARK)* support.
+***
+### Requirements
+- **[Blender](https://www.blender.org/)** (2.82 or higher)
+- *[Fast64](https://github.com/Fast-64/fast64)* Blender plugin
+
+### Basic Setup
+To export models for usage in Saturn, you will need to configure Fast64 to export to C. You can do so by navigating to **SM64** -> **SM64 File Settings** -> **Export type** and set to **C**.
+
+*You do not need to specify a ROM, Decomp folder, or any other file path.*
+
+![](https://cdn.discordapp.com/attachments/956698449871519765/956698459048644678/unknown.png)
+
+In **SM64 Geolayout Exporter**, enable **Custom Export Path** and set the **Directory** to your model's folder (e.g. `<path_to_build_folder>/dynos/packs/CustomMario`). Set **Folder Name** to `mario` and **Geolayout Name** to `mario_geo`. 
+
+![](https://media.discordapp.net/attachments/956698449871519765/956699344701124608/unknown.png)
+
+### Adding Color Code Support
+Saturn models can also support color codes. Saturn identifies a color-codable part based on it's shade color value. Each part follows Mario's vanilla colors, ***except*** the gloves, which are solid green. *This was done to avoid texture lighting issues.*
+```
+Hat - #7F0000
+Overalls - #00007F
+Gloves - #007F00 (green)
+Shoes - #390E07
+Skin - #7F603C
+Hair - #390300
+```
+**NOTE:** Models exported from *Fast64* sometimes have inaccurate shading colors. It is recommended to check the `model.inc.c` and verify the shading value on each Light before testing compatibility. ***MAKE SURE*** to delete `mario_geo.bin` after every model edit to reset the cached modeldata.
+
+![](https://cdn.discordapp.com/attachments/956698449871519765/956702339329327165/unknown.png)
+
+If done correctly, exported models should have their Lights overwritten by Saturn's CC editor. The glove color should also default back to white.
+
+#### Extra CometSPARK Lights
+Saturn also has support for *[CometSPARK](https://github.com/projectcomet64/SPARK) GameShark* codes, allowing 6 more color-codable Lights to be used in a model.
+```
+Shirt - #7F7F00
+Shoulders - #007F40
+Arms - #007F40
+Pelvis - #7F007F
+Thigh - #7F0040
+Calf - #40007F
+```
+In order to be identified by Saturn, each *CometSPARK* model **must have** `CmtSPARK` present in the model folder's name.
+
+*A model named `CmtSPARK Mario` has been shipped with Saturn as an example.*
+
+### Adding Customizable Textures
+To export textures alongside a Saturn model, navigate to **Fast64** -> **F3D Global Settings** and enable **Save Textures**.
+
+![](https://media.discordapp.net/attachments/956698449871519765/956704777692135434/unknown.png)
+
+In each Fast3D material, make sure the **Format** is set to `RGBA 16-bit`.
+
+![](https://media.discordapp.net/attachments/956698449871519765/956705136267390976/unknown.png)
+
+And finally, before exporting, verify that **Save texture.inc.c separately** is disabled as it is incompatible with *DynOS*.
+
+![](https://cdn.discordapp.com/attachments/956698449871519765/956705464261959730/unknown.png)
+
+Exported models should now contain editable PNG textures. Note that after each model/texture edit, the `mario_geo.bin` file must be deleted (and Saturn relaunched) to reset the cached modeldata.
