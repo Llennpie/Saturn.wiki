@@ -7,7 +7,7 @@ So, where is everything, anyway?
 [WINDOWS]  %APPDATA%\SaturnME\
 [LINUX]    ~/.local/share/SaturnME/
 ```
-*You can get a 100% save file here:* | [Moon Edition](https://cdn.discordapp.com/attachments/814630624920076298/915021206888001566/Moon64-Save-1.dat) | [Legacy](https://cdn.discordapp.com/attachments/864636093651484672/864997798829883412/sm64_save_file.bin)
+*You can get a 100% save file here:* [Legacy](https://cdn.discordapp.com/attachments/864636093651484672/864997798829883412/sm64_save_file.bin) | [Moon Edition](https://cdn.discordapp.com/attachments/814630624920076298/915021206888001566/Moon64-Save-1.dat)
 
 ***
 
