@@ -2,6 +2,7 @@
 
 * [Linux](Compiling-on-Linux)
 * [Windows](Compiling-on-Windows)
+* ***(untested)*** [Mac OS X](Compiling-on-Mac-OS-X)
 
 ***
 
