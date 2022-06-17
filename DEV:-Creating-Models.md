@@ -52,7 +52,8 @@ Pelvis - #7F007F
 Thigh - #7F0040
 Calf - #40007F
 ```
-In order to be identified by Saturn, each *CometSPARK* model **must have** `CmtSPARK` present in the model folder's name.
+
+CometSPARK support can be enabled in the editor under the Model Packs list.
 
 *A model named `CmtSPARK Mario` has been shipped with Saturn as an example.*
 
