@@ -1,18 +1,29 @@
-## Set up MSYS2
+**Currently, the easiest way to install Saturn is with** ***[sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/)*****. It will automatically download, update, and manage Saturn with minimal setup.**
+
+![sm64pcBuilder2](https://media.discordapp.net/attachments/814630624920076298/988491970349502465/unknown.png)
+
+In case you still want to compile the repo manually, follow the steps below.
+
+***
+
+# Compiling with MINGW64 (advanced)
+
+### Set up MSYS2
 Compiling on Windows requires [MSYS2](https://www.msys2.org/). Download it and launch the `MINGW64` executable (`MINGW32`/32-bit is untested).
 
 ***Do not launch standard MSYS2. Search "MINGW" in the start menu and choose 64-bit.  It has a blue icon.***
 
 Enter `pacman -Syuu` in the prompt and hit Enter. Press `Y` when it asks if you want to update packages. This updates the packages to their latest versions.
 
-## Dependencies
+### Install Dependencies
 
-Enter this command to install necessary packages:
+Copy/paste this command into the terminal to install necessary packages:
 ```
 pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-glew mingw-w64-x86_64-glew mingw-w64-i686-SDL2 mingw-w64-i686-SDL mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL python3
 ```
 
-## Building
+### Building
+Enter these two commands separately:
 ```
 git clone https://github.com/Llennpie/Saturn
 cd Saturn
@@ -26,3 +37,16 @@ make
 You can optionally append `-j4` where 4 is the number of cores your computer has. This may speed up the compiling process.
 
 When finished, an executable will be created in `/build/us_pc/`.
+
+### Updating Saturn
+If you've already built Saturn before, but want to update to a newer version, you can do so without repeating the above steps.
+
+First, re-enter your Saturn directory:
+```
+cd Saturn
+```
+Pull the latest commit, and then run `make` once more.
+```
+git pull
+make
+```
