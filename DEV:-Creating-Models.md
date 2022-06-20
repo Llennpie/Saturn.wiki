@@ -10,11 +10,11 @@ This guide will explain the fundamentals of creating a Saturn-compatible model, 
 - *[Protecting Models](#protecting-models)*
 ***
 
-## Basic Setup
-
-#### Requirements
+### Requirements
 - **[Blender](https://www.blender.org/)** (2.82 or higher)
 - *[Fast64](https://github.com/Fast-64/fast64)* Blender plugin
+
+## Basic Setup
 
 To export models for usage in Saturn, you will need to configure Fast64 to export to C. You can do so by navigating to **SM64** -> **SM64 File Settings** -> **Export type** and set to **C**.
 
@@ -25,6 +25,8 @@ To export models for usage in Saturn, you will need to configure Fast64 to expor
 In **SM64 Geolayout Exporter**, enable **Custom Export Path** and set the **Directory** to your model's folder (e.g. `<path_to_build_folder>/dynos/packs/CustomMario`). Set **Folder Name** to `mario` and **Geolayout Name** to `mario_geo`. 
 
 ![](https://media.discordapp.net/attachments/956698449871519765/956699344701124608/unknown.png)
+
+Once finished, select your armature and press **Export Armature Geolayout**. Relaunch Saturn and the model should appear in the Model Packs list.
 
 ## Adding Color Code Support
 Saturn models can also support color codes. Saturn identifies a color-codable part based on it's shade color value. Each part follows Mario's vanilla colors, ***except*** the gloves, which are solid green. *This was done to avoid texture lighting issues.*
@@ -71,17 +73,20 @@ First, create a separate material for each eye expression. There are 8 max - **o
 
 ![image](https://user-images.githubusercontent.com/44985633/160030138-ae2879e7-bfc0-4a64-8942-8a507eb6fa08.png)
 
-Next, enter *Pose Mode** and highlight the `000-switch.001` bone (see below image).
+Next, enter **Pose Mode** and highlight the `000-switch.001` bone (see below image).
 
 ![image](https://user-images.githubusercontent.com/44985633/160030419-9b219bf6-b484-4691-a552-a4eebee57901.png)
 
-You can now set material overrides for each switch option (e.g. Switch Option 3 is **left**, we overwrite Mario's neutral expression with the material we defined earlier).
+You can now set material overrides for each switch option (e.g. Switch Option 3 is **left**, we overwrite Mario's neutral expression with our new custom eye material we defined earlier).
 
 ![image](https://user-images.githubusercontent.com/44985633/160030562-a4743fb0-1c1b-462f-b2f6-7f113ce2ee25.png)
 
 *See the below section for information on how to allow users to edit these defined eye textures.*
 
 ## Adding Customizable Textures
+By default, textures will be embedded in the `model.inc.c` file. *Note that this does not remove or "bypass" copyright restrictions, it just reduces file sizes and makes textures harder to edit.*
+However, you can also choose to export textures as easy-to-edit PNG files.
+
 To export textures alongside a Saturn model, navigate to **Fast64** -> **F3D Global Settings** and enable **Save Textures**.
 
 ![](https://media.discordapp.net/attachments/956698449871519765/956704777692135434/unknown.png)
