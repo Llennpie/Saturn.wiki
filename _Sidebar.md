@@ -7,3 +7,4 @@
 * [File Guide](https://github.com/Llennpie/Saturn/wiki/File-Guide)
 * **Developers**
   * [Creating Models](https://github.com/Llennpie/Saturn/wiki/DEV:-Creating-Models)
+  * [Custom Animations](https://github.com/Llennpie/Saturn/wiki/DEV:-Custom-Animations)
