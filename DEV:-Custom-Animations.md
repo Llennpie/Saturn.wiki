@@ -62,7 +62,7 @@ static const s16 anim_XX_values[] = {
 };
 ```
 
-For instance, if you wanted to replace the triple jump animation (which code is `C1`), the final must be named `anim_C1.inc.c` and must contain the structures `anim_C1`, `anim_C1_indices` and `anim_C1_values`.
+For instance, if you wanted to replace the triple jump animation (which code is `C1`), the file must be named `anim_C1.inc.c` and must contain the structures `anim_C1`, `anim_C1_indices` and `anim_C1_values`.
 
 ### Completion and Final Notes
 
