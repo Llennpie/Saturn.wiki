@@ -22,22 +22,25 @@ The most common questions answered.
 
     Toggle Machinima Camera = F
     Play Selected Animation = G
+    Pause Animation (while playing) = P
+    Toggle HUD = H
     ```
 
   - You can control the machinima camera using R (Right Shift) and the C-Buttons (Arrow Keys). L (Left Shift) and the C-Buttons control up/down movement.
+    - In settings, an alternative control method using the Mouse/Keyboard can be found.
 
 - **How do I edit my controls?**
 
-  - Currently, we haven't implemented a controls editor yet. You can edit it manually in the config file (see path [here](https://github.com/Llennpie/Saturn/wiki/File-Guide)) and/or copy the control values over from sm64ex.
+  - You can edit your controls in sm64ex's settings. Pause the game, press Z (K) and navigate to controls.
 
 - **"Virus detected" on Windows??**
 
   - Sometimes _Moon Edition_ raises a false positive in Windows Defender. We're not completely sure why yet, but it's likely because of the _Discord Rich Presence_ DLL file. You can set an exception for this in Defender, or briefly disable the antivirus while Saturn downloads.
 
-- **How do I hide the top menu bar?**
+- **How do I hide the top menu bar in** ***Moon Edition*** **?**
 
   - In _Moon Edition_, the game window's default resolution is `1280 x 768`. This is 720p, with 48px of extra height. This allows the window to be slid up (in a recording software or in post-editing) and the menu bar to be hidden.
-  - This can easily be done with [OBS](https://obsproject.com/) *(recommended)* or in a video-editing software such as [VEGAS Pro](https://www.vegascreativesoftware.com/ca/vegas-pro/).
+    - This can easily be done with [OBS](https://obsproject.com/) *(recommended)* or in a video-editing software such as [VEGAS Pro](https://www.vegascreativesoftware.com/ca/vegas-pro/).
 
 - **Can I use FRAPS to record?**
 
