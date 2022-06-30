@@ -10,9 +10,7 @@ This guide will explain how to create custom animations via DynOS.
 - **[Blender](https://www.blender.org/)** (2.82 or higher)
 - *[Fast64](https://github.com/Fast-64/fast64)* Blender plugin
 
-## Basic Setup
-
-### Exporting an Animation with Fast64
+## Exporting an Animation with Fast64
 
 To export animations for usage in Saturn, you will need to configure Fast64 to export to C. You can do so by navigating to **SM64** -> **SM64 File Settings** -> **Export type** and set to **C**.
 
@@ -30,7 +28,7 @@ Once finished, select your armature and press **Export Animation**.
 
 Navigate to where the animation was saved. A folder called `mario/` should have been created where you saved the animation. Copy the `mario/` folder into your model pack's directory (the folders should align).
 
-### Fixing the Animation for DynOS
+## Fixing the Animation for DynOS
 
 Now that the animation is in the correct folder, we can start tweaking it to work with DynOS.
 
@@ -64,7 +62,7 @@ static const s16 anim_XX_values[] = {
 
 For instance, if you wanted to replace the triple jump animation (which code is `C1`), the file must be named `anim_C1.inc.c` and must contain the structures `anim_C1`, `anim_C1_indices` and `anim_C1_values`.
 
-### Completion and Final Notes
+## Completion and Final Notes
 
 Once that's renamed, delete the model's `mario_geo.bin` and launch Saturn. If set up correctly, playing the animation you replaced should have the intended result. Currently, the animation mixtape is not *visually* configured to work with replaced animations, but it should still work fine.
 
