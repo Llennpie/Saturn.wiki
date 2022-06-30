@@ -5,7 +5,7 @@ This guide will explain the fundamentals of creating a Saturn-compatible model, 
 - *[Color Code Support](#adding-color-code-support)*
   - *Extra CometSPARK Lights*
   - *Default GameShark Code*
-- *[Extra Eye States](#adding-extra-eye-states)*
+- *[Adding Expressions](#adding-expressions)*
 - *[Customizable Textures](#adding-customizable-textures)*
 - *[Protecting Models](#protecting-models)*
 ***
@@ -66,22 +66,28 @@ Simply place a GS file (`.gs`) in the model folder and rename it to `default.gs`
 
 Once set, you can test in Saturn by right clicking your model in the model packs list and selecting **Set Model CC**.
 
-## Adding Extra Eye States
-Saturn makes use of Mario's 4 unused eye states as custom facial expressions. Model authors can specify which material/texture is swapped.
+## Adding Expressions
+Saturn makes use of Mario's unused "left" eye state for custom facial expressions. This means that model authors have full control over which material/texture is swapped.
 
-First, create a separate material for each eye expression. There are 8 max - **open (blink)**, **half (blink)**, **closed (blink)**, **left**, **right**, **up**, **down**, and **dead**.
+In Blender, create a copy of Mario's face/eye texture (or the texture you wish to replace/overwrite). You only need one extra material for eye texture support, but must create another if you wish to use a mouth expression.
 
-![image](https://user-images.githubusercontent.com/44985633/160030138-ae2879e7-bfc0-4a64-8942-8a507eb6fa08.png)
+This next step is arguably the most important - The texture's file name (**not** the material name) ***must contain the keyword*** `saturn_eye`. It can be `saturn_eye_spark`, `i_love_saturn_eye_support`, etc. as long as it contains the exact keyword somewhere in the PNG name. For mouth support, repeat this step but with the keyword `saturn_mouth`.
+
+![image](https://user-images.githubusercontent.com/44985633/176739845-08fa934b-ffcf-410b-92bb-dd8a98f0fbd4.png)
 
 Next, enter **Pose Mode** and highlight the `000-switch.001` bone (see below image).
 
 ![image](https://user-images.githubusercontent.com/44985633/160030419-9b219bf6-b484-4691-a552-a4eebee57901.png)
 
+Select **Switch Option 3** (the *left* eye state) and assign a **Material Override**. We overwrite Mario's neutral expression with the material we defined earlier. *If you are adding mouth support, you can skip this step.*
+
 You can now set material overrides for each switch option (e.g. Switch Option 3 is **left**, we overwrite Mario's neutral expression with our new custom eye material we defined earlier).
 
 ![image](https://user-images.githubusercontent.com/44985633/160030562-a4743fb0-1c1b-462f-b2f6-7f113ce2ee25.png)
 
-*See the below section for information on how to allow users to edit these defined eye textures.*
+Your model should now be configured to load external eye and/or mouth texture expressions. Place files in `dynos/packs/<model_folder>/eyes/` and `dynos/packs/<model_folder>/mouths/`.
+
+![image](https://user-images.githubusercontent.com/44985633/176740593-94e7f66b-1ba8-46d1-934d-7e1c849228ce.png)
 
 ## Adding Customizable Textures
 By default, textures will be embedded in the `model.inc.c` file. *Note that this does not remove or "bypass" copyright restrictions, it just reduces file sizes and makes textures harder to edit.*
