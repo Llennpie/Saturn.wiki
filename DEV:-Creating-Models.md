@@ -28,6 +28,15 @@ In **SM64 Geolayout Exporter**, enable **Custom Export Path** and set the **Dire
 
 Once finished, select your armature and press **Export Armature Geolayout**. Relaunch Saturn and the model should appear in the Model Packs list.
 
+## Adding Metadata
+As of `2022-08-14`, Saturn now uses a `model.json` file to store basic model information. This includes the model's name, author, version, and whether or not it supports color codes and/or *CometSPARK* lights.
+
+This isn't necessary to use models, but is required for the below sections.
+
+![model.json](https://media.discordapp.net/attachments/966909012568313876/1008480630075559977/unknown.png)
+
+Each `model.json` file must be placed in the model's root folder (`dynos/packs/<ModelFolder>/model.json`).
+
 ## Adding Color Code Support
 Saturn models can also support color codes. Saturn identifies a color-codable part based on it's shade color value. Each part follows Mario's vanilla colors, ***except*** the gloves, which are solid green. *This was done to avoid texture lighting issues.*
 ```
@@ -38,11 +47,7 @@ Shoes - #390E07
 Skin - #7F603C
 Hair - #390300
 ```
-**NOTE:** Models exported from *Fast64* sometimes have inaccurate shading colors. It is recommended to check the `model.inc.c` and verify the shading value on each Light before testing compatibility. ***MAKE SURE*** to delete `mario_geo.bin` after every model edit to reset the cached modeldata.
-
-![](https://cdn.discordapp.com/attachments/956698449871519765/956702339329327165/unknown.png)
-
-If done correctly, exported models should have their Lights overwritten by Saturn's CC editor. The glove color should also default back to white.
+Color code support can be enabled/disabled by changing `cc_support` in the `model.json` file.
 
 ### Extra CometSPARK Lights
 Saturn also has support for *[CometSPARK](https://github.com/projectcomet64/SPARK) GameShark* codes, allowing 6 more color-codable Lights to be used in a model.
@@ -55,7 +60,7 @@ Thigh - #7F0040
 Calf - #40007F
 ```
 
-CometSPARK support can be enabled in the editor under the Model Packs list.
+CometSPARK support can be enabled by setting `spark_support` to `true` in the `model.json` file.
 
 *A model named `CmtSPARK Mario` has been shipped with Saturn as an example.*
 
@@ -67,27 +72,35 @@ Simply place a GS file (`.gs`) in the model folder and rename it to `default.gs`
 Once set, you can test in Saturn by right clicking your model in the model packs list and selecting **Set Model CC**.
 
 ## Adding Expressions
-Saturn makes use of Mario's unused "left" eye state for custom facial expressions. This means that model authors have full control over which material/texture is swapped.
+Saturn models support up to 6 "expressions" for users to customize. This can be eyes, sideburns, eyebrows, sunglasses - you name it.
 
-In Blender, create a copy of Mario's face/eye texture (or the texture you wish to replace/overwrite). You only need one extra material for eye texture support, but must create another if you wish to use a mouth expression.
-
-This next step is arguably the most important - The texture's file name (**not** the material name) ***must contain the keyword*** `saturn_eye`. It can be `saturn_eye_spark`, `i_love_saturn_eye_support`, etc. as long as it contains the exact keyword somewhere in the PNG name. For mouth support, repeat this step but with the keyword `saturn_mouth`.
+In Blender, create a new Fast64 material for each expression you want to add. This next step is arguably the most important - The texture's file name (**not** the material name) ***must contain the keyword*** `saturn_<expression>`, where `<expression>` is the name of your expression. This can be `saturn_cape_asdanhfdfd` or `saturn_eye_blahblah`, as long as it contains that **keyword**.
 
 ![image](https://user-images.githubusercontent.com/44985633/176739845-08fa934b-ffcf-410b-92bb-dd8a98f0fbd4.png)
 
-Next, enter **Pose Mode** and highlight the `000-switch.001` bone (see below image).
+Next, create a folder inside your model's folder called `expressions/`. Inside that folder, create one folder for every expression, named after the **keyword** you specified above. For example, `dynos/packs/<ModelFolder>/cape/`. You can place as many PNG files as you want in these folders, and Saturn will swap them out accordingly.
+
+For ***eye*** textures, we make one small exception:
+
+### Eyes
+
+As Mario's blinking state consists of 3 looping textures, Saturn makes use of Mario's unused "left" eye state for custom eye expressions.
+
+In Blender, enter **Pose Mode** and highlight the `000-switch.001` bone (see below image).
 
 ![image](https://user-images.githubusercontent.com/44985633/160030419-9b219bf6-b484-4691-a552-a4eebee57901.png)
 
-Select **Switch Option 3** (the *left* eye state) and assign a **Material Override**. We overwrite Mario's neutral expression with the material we defined earlier. *If you are adding mouth support, you can skip this step.*
+Select **Switch Option 3** (the *left* eye state) and assign a **Material Override**. We overwrite Mario's neutral expression with the eye material we defined earlier.
 
-You can now set material overrides for each switch option (e.g. Switch Option 3 is **left**, we overwrite Mario's neutral expression with our new custom eye material we defined earlier).
+You can now set material overrides for each switch option (e.g. Switch Option 3 is **left**, we overwrite Mario's neutral expression with our new custom `saturn_eye_blahblah` material we defined earlier).
 
 ![image](https://user-images.githubusercontent.com/44985633/160030562-a4743fb0-1c1b-462f-b2f6-7f113ce2ee25.png)
 
-Your model should now be configured to load external eye and/or mouth texture expressions. Place files in `dynos/packs/<model_folder>/eyes/` and `dynos/packs/<model_folder>/mouths/`.
+After exporting, select `CUSTOM...` in the Saturn eyes dropdown. If your eyes get swapped, you've set this up successfully!
 
-![image](https://user-images.githubusercontent.com/44985633/176740593-94e7f66b-1ba8-46d1-934d-7e1c849228ce.png)
+![image](https://cdn.discordapp.com/attachments/811825582069252169/1008489938729308260/unknown.png)
+
+*As a side note, if an `eyes/` folder is not present in `expressions/`, Saturn will use the `dynos/eyes/` folder instead - This is helpful if you don't want model-specific eye textures!*
 
 ## Adding Customizable Textures
 By default, textures will be embedded in the `model.inc.c` file. *Note that this does not remove or "bypass" copyright restrictions, it just reduces file sizes and makes textures harder to edit.*
@@ -97,7 +110,7 @@ To export textures alongside a Saturn model, navigate to **Fast64** -> **F3D Glo
 
 ![](https://media.discordapp.net/attachments/956698449871519765/956704777692135434/unknown.png)
 
-In each Fast3D material, make sure the **Format** is set to `RGBA 16-bit`.
+In each Fast3D material, make sure the **Format** is ***NOT*** set to `Color Index`. These will break in *DynOS*! I suggest using `RGBA 16-bit` instead.
 
 ![](https://media.discordapp.net/attachments/956698449871519765/956705136267390976/unknown.png)
 
