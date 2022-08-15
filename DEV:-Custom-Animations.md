@@ -34,7 +34,7 @@ Now that the animation is in the correct folder, we can start tweaking it to wor
 
 First, delete the `anim_header.h` in `mario/` as it is not required. In the `anims/` folder, delete both `data.inc.c` and `table.inc.c`. You should be left with one animation C file - `anim_<some_animation_name>.inc.c`.
 
-You must now rename the animation file to `anim_XX.inc.c`, where `XX` is the hexadecimal code of the replaced animation. For this example, I'll be using `00` - the first animation that appears in Saturn's animation list - `MARIO_ANIM_SLOW_LEDGE_GRAB`. *You can view the list of codes associated to each animation in file `Saturn/include/mario_animation_ids.h`.*
+You must now rename the animation file to `anim_XX.inc.c`, where `XX` is the hexadecimal code of the replaced animation. For this example, I'll be using `00`, or as it is called in-game, `MARIO_ANIM_SLOW_LEDGE_GRAB`. *You can view the list of codes associated to each animation in file `Saturn/include/mario_animation_ids.h`.*
 
 ![image](https://user-images.githubusercontent.com/44985633/176550740-e7d8eed3-3b12-4d13-893a-1d96bd0fb014.png)
 
