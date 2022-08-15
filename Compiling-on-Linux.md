@@ -3,7 +3,7 @@ This guide has been tested with _Ubuntu 20.04_ only. For dependencies of other p
 
 **Ubuntu**
 ```
-sudo apt install build-essential git python3 libglew-dev libsdl2-dev curl libcurl4-gnutls-dev
+sudo apt install build-essential git python3 libglew-dev libsdl2-dev curl libcurl4-gnutls-dev libjsoncpp-dev
 ```
 
 ## Building
