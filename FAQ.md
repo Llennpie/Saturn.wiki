@@ -17,17 +17,17 @@ The most common questions answered.
     Analog Stick = WASD
     C-Buttons = Arrow Keys
 
+    Toggle Machinima Camera = F
+    Play Selected Animation = O
+    Pause Animation (while playing) = P
+    Loop Animation = I
+
     Fullscreen = Left Alt + Enter
     Show Menu = F1
-
-    Toggle Machinima Camera = F
-    Play Selected Animation = G
-    Pause Animation (while playing) = P
-    Toggle HUD = H
     ```
 
-  - You can control the machinima camera using R (Right Shift) and the C-Buttons (Arrow Keys). L (Left Shift) and the C-Buttons control up/down movement.
-    - In settings, an alternative control method using the Mouse/Keyboard can be found.
+  - You can control the machinima camera using Y/G/H/J. T and U control up/down movement, while holding R allows the camera to be rotated.
+    - In settings, a few alternative control methods can be found.
 
 - **How do I edit my controls?**
 
@@ -37,14 +37,16 @@ The most common questions answered.
 
   - Sometimes _Moon Edition_ raises a false positive in Windows Defender. We're not completely sure why yet, but it's likely because of the _Discord Rich Presence_ DLL file. You can set an exception for this in Defender, or briefly disable the antivirus while Saturn downloads.
 
-- **How do I hide the top menu bar in** ***Moon Edition*** **?**
+- **How do I hide the top menu bar?**
 
+  - In _Legacy_, you can press F1 to toggle all UI, including the menu bar at the top of the screen.
   - In _Moon Edition_, the game window's default resolution is `1280 x 768`. This is 720p, with 48px of extra height. This allows the window to be slid up (in a recording software or in post-editing) and the menu bar to be hidden.
     - This can easily be done with [OBS](https://obsproject.com/) *(recommended)* or in a video-editing software such as [VEGAS Pro](https://www.vegascreativesoftware.com/ca/vegas-pro/).
 
 - **Can I use FRAPS to record?**
 
-  - FRAPS is outdated software and is likely unsupported on Saturn. *This is out of our control.* FRAPS itself hasn't been updated in nearly 10 years, so it's unlikely they will ever update it to work on newer software. If you are looking for lossless recordings, *OBS* should be able to do that just as well.
+  - Maybe!
+  - FRAPS is outdated software and is *probably* unsupported on Saturn. If not, unfortunately this is out of our control. FRAPS itself hasn't been updated in nearly 10 years, so it's unlikely they will ever update it to work on newer software. If you are looking for lossless recordings, *OBS* should be able to do that just as well.
 
 - **Is there a 120 star save file for Saturn?**
 
