@@ -39,25 +39,27 @@ Each `model.json` file must be placed in the model's root folder (`dynos/packs/<
 
 ## Adding Color Code Support
 Saturn models can also support color codes. Saturn identifies a color-codable part based on it's shade color value. Each part follows Mario's vanilla colors, ***except*** the gloves, which are solid green. *This was done to avoid texture lighting issues.*
+
+To add color-codable limbs, simply edit a Fast3D material's Light color to use one of the following hex codes:
 ```
-Hat - #7F0000
-Overalls - #00007F
-Gloves - #007F00 (green)
-Shoes - #390E07
-Skin - #7F603C
-Hair - #390300
+Hat - #FF0000
+Overalls - #0000FF
+Gloves - #00FF00 (green)
+Shoes - #721C0E
+Skin - #FEC179
+Hair - #730600
 ```
 Color code support can be enabled/disabled by changing `cc_support` in the `model.json` file.
 
 ### Extra CometSPARK Lights
 Saturn also has support for *[CometSPARK](https://github.com/projectcomet64/SPARK) GameShark* codes, allowing 6 more color-codable Lights to be used in a model.
 ```
-Shirt - #7F7F00
-Shoulders - #007F40
-Arms - #007F40
-Pelvis - #7F007F
-Thigh - #7F0040
-Calf - #40007F
+Shirt - #FFFF00
+Shoulders - #00FF7F
+Arms - #00FF7F
+Pelvis - #FF00FF
+Thigh - #FF007F
+Calf - #FF007F
 ```
 
 CometSPARK support can be enabled by setting `spark_support` to `true` in the `model.json` file.
