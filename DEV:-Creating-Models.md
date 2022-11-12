@@ -74,7 +74,7 @@ Simply place a GS file (`.gs`) in the model folder and rename it to `default.gs`
 Once set, you can test in Saturn by right clicking your model in the model packs list and selecting **Set Model CC**.
 
 ## Adding Expressions
-Saturn models support up to 6 "expressions" for users to customize. This can be eyes, sideburns, eyebrows, sunglasses - you name it.
+Saturn models support up to 8 texture "expressions" for users to customize. These can be eyes, sideburns, eyebrows, sunglasses - you name it, and they can be changed at runtime.
 
 In Blender, create a new Fast64 material for each expression you want to add. This next step is arguably the most important - The texture's file name (**not** the material name) ***must contain the keyword*** `saturn_<expression>`, where `<expression>` is the name of your expression. This can be `saturn_cape_asdanhfdfd` or `saturn_eye_blahblah`, as long as it contains that **keyword**.
 
@@ -103,6 +103,18 @@ After exporting, select `CUSTOM...` in the Saturn eyes dropdown. If your eyes ge
 ![image](https://cdn.discordapp.com/attachments/811825582069252169/1008489938729308260/unknown.png)
 
 *As a side note, if an `eyes/` folder is not present in `expressions/`, Saturn will use the `dynos/eyes/` folder instead - This is helpful if you don't want model-specific eye textures!*
+
+### (OPTIONAL) Checkboxes
+
+Optionally, if you have an expression that's just "on" and "off", you can choose to have it displayed as a convenient little checkbox instead of a dropdown.
+
+![image](https://user-images.githubusercontent.com/44985633/201457117-529685a7-3887-4c5b-9dcb-453cf0548545.png)
+
+Getting these set up is easy - just rename your 2 textures to `default.png` and `none.png`.
+
+![image](https://user-images.githubusercontent.com/44985633/201457185-8cce7a81-688e-447a-9ed5-a001a50a8de3.png)
+
+If you wish to reverse these (checkbox disabled by default), you can use the filenames `0-none.png` and `default.png` so none appears first alphabetically.
 
 ## Adding Customizable Textures
 By default, textures will be embedded in the `model.inc.c` file. *Note that this does not remove or "bypass" copyright restrictions, it just reduces file sizes and makes textures harder to edit.*
