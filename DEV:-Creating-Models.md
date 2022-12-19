@@ -1,5 +1,9 @@
 This guide will explain the fundamentals of creating a Saturn-compatible model, as well as adding color code and/or *[CometSPARK](https://github.com/projectcomet64/SPARK)* support.
+
+### ***NOTE: This guide assumes you have prior knowledge of Blender and Fast64 - if you're new to that sort of thing, I highly recommend [watching a YouTube tutorial](https://www.youtube.com/watch?v=D-ZQsYedBt8) and familiarizing yourself with the process.***
+
 ***
+
 ### Table of Contents
 - *Basic Setup*
 - *[Color Code Support](#adding-color-code-support)*
