@@ -64,8 +64,6 @@ Calf - #FF007F
 
 CometSPARK support can be enabled by setting `spark_support` to `true` in the `model.json` file.
 
-*A model named `CmtSPARK Mario` has been shipped with Saturn as an example.*
-
 ### Adding a Default GameShark Code
 You can add a default *GameShark* (.gs) code to your model, which can be enabled from within the editor. This is recommended for models that have an intended color palette (such as Luigi or Sonic).
 
