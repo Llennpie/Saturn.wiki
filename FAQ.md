@@ -2,6 +2,10 @@ The most common questions answered.
 
 ***
 
+- ***How do I install Saturn?***
+
+  - Read one of the [compilation guides](https://github.com/Llennpie/Saturn/wiki) to get started.
+
 - **What are the default controls?**
 
   - **A controller is recommended to use Saturn, but not required.** By default, the keyboard controls are:
