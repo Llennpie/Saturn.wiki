@@ -9,6 +9,7 @@ This guide will explain the fundamentals of creating a Saturn-compatible model, 
 - *[Color Code Support](#adding-color-code-support)*
   - *Extra CometSPARK Lights*
   - *Default GameShark Code*
+  - *CC Editor Labels* `(new)`
 - *[Adding Expressions](#adding-expressions)*
 - *[Customizable Textures](#adding-customizable-textures)*
 - *[Protecting Models](#protecting-models)*
@@ -33,9 +34,9 @@ In **SM64 Geolayout Exporter**, enable **Custom Export Path** and set the **Dire
 Once finished, select your armature and press **Export Armature Geolayout**. Relaunch Saturn and the model should appear in the Model Packs list.
 
 ## Adding Metadata
-As of `2022-08-14`, Saturn now uses a `model.json` file to store basic model information. This includes the model's name, author, version, and whether or not it supports color codes and/or *CometSPARK* lights.
+As of `2022-08-14`, Saturn now uses a `model.json` file to store basic model information. This includes the model's name, author, description, version, and info for model-specific color codes and/or *CometSPARK* lights.
 
-This isn't necessary to use models, but is required for the below sections.
+This isn't necessary to use models, but it **is required for the below sections**.
 
 ![model.json](https://media.discordapp.net/attachments/966909012568313876/1008480630075559977/unknown.png)
 
@@ -69,11 +70,33 @@ Calf - #FF007F
 CometSPARK support can be enabled by setting `spark_support` to `true` in the `model.json` file.
 
 ### Adding a Default GameShark Code
-You can add a default *GameShark* (.gs) code to your model, which can be enabled from within the editor. This is recommended for models that have an intended color palette (such as Luigi or Sonic).
+If your model has color code support, is recommended you add a default *GameShark* (.gs) code. Unlike standard GS files, default GameShark codes will appear at the top of the model's color code list, and **are not editable or removeable**.
 
 Simply place a GS file (`.gs`) in the model folder and rename it to `default.gs`.
 
-Once set, you can test in Saturn by right clicking your model in the model packs list and selecting **Set Model CC**.
+### CC Editor Labels
+Models can be configured to automatically adjust the Color Code Editor. This allows model authors to change label names or hide colors entirely. Ideally, you'd only want to show values your model uses.
+
+![image](https://user-images.githubusercontent.com/44985633/218337333-fb759580-047a-4cd7-9790-3950674ab534.png)
+
+In the above screenshot, the `model.json` file contains the snippet:
+```
+"colors": {
+    "hat": "Robe",
+    "overalls": "Mask",
+    "gloves": "Belt Buckle",
+    "skin": "Soles",
+    "hair": "Belt",
+    "shirt": "Spear Tip",
+    "shoulders": "Spear Handle",
+    "arms": "Spear Hilt",
+    "pelvis": "",
+    "thighs": "",
+    "calves": ""
+}
+```
+
+Each entry can be defined with a corresponding label name. Entries with `""` are hidden from the editor, whereas segments left out (i.e. `"shoes"` in the above example) are skipped.
 
 ## Adding Expressions
 Saturn models support up to 8 texture "expressions" for users to customize. These can be eyes, sideburns, eyebrows, sunglasses - you name it, and they can be changed at runtime.
