@@ -47,24 +47,27 @@ Saturn models can also support color codes. Saturn identifies a color-codable pa
 
 To add color-codable limbs, simply edit a Fast3D material's Light color to use one of the following hex codes:
 ```
-Hat - #FF0000
-Overalls - #0000FF
-Gloves - #00FF00 (green)
-Shoes - #721C0E
-Skin - #FEC179
-Hair - #730600
+Hat - #FF0000, shade #7F0000
+Overalls - #0000FF, shade #00007F
+Gloves - #00FF00 (green), shade #007F00
+Shoes - #721C0E, shade #390E07
+Skin - #FEC179, shade #7F603C
+Hair - #730600, shade #390300
 ```
+
+***NOTE: On newer versions of Fast64, you may need to disable "Automatic Ambient Color" and specify a light's shade hex (see above). This is likely a bug with Fast64 that causes it to sometimes export inaccurate shading colors.***
+
 Color code support can be enabled/disabled by changing `cc_support` in the `model.json` file.
 
 ### Extra CometSPARK Lights
 Saturn also has support for *[CometSPARK](https://github.com/projectcomet64/SPARK) GameShark* codes, allowing 6 more color-codable Lights to be used in a model.
 ```
-Shirt - #FFFF00
-Shoulders - #00FF7F
-Arms - #00FF7F
-Pelvis - #FF00FF
-Thigh - #FF007F
-Calf - #FF007F
+Shirt - #FFFF00, shade #7F7F00
+Shoulders - #00FFFF, shade #007F7F
+Arms - #00FF7F, shade #007F40
+Pelvis - #FF00FF, shade #7F007F
+Thigh - #FF007F, shade #7F0040
+Calf - #FF007F, shade #7F0040
 ```
 
 CometSPARK support can be enabled by setting `spark_support` to `true` in the `model.json` file.
@@ -164,4 +167,4 @@ Exported models should now contain editable PNG textures. Note that after each m
 ## Protecting Models
 The `mario_geo.bin` file may be distributed without needing to include `mario/` folder. This file contains pre-cached model data, which restricts it from editing. In a way, this allows model authors to "protect" their models from being modified directly.
 
-**NOTE:** If you have copyrighted/vanilla textures in your model, it ***WILL STILL BE*** included in the `mario_geo.bin` file. Be careful on distributing them publicly! (gg Nintendo)
+***NOTE: If you have copyrighted/vanilla textures in your model, it ***WILL STILL BE*** included in the `mario_geo.bin` file. Be careful on distributing them publicly! (gg Nintendo)***
