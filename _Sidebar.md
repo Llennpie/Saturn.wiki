@@ -8,3 +8,4 @@
 * **Developers**
   * [Creating Models](https://github.com/Llennpie/Saturn/wiki/DEV:-Creating-Models)
   * [Custom Animations](https://github.com/Llennpie/Saturn/wiki/DEV:-Custom-Animations)
+  * [Switch Commands](https://github.com/Llennpie/Saturn/wiki/DEV:-Switch-Commands)
