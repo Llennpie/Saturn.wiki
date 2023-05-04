@@ -67,7 +67,7 @@ Shoulders - #00FFFF, shade #007F7F
 Arms - #00FF7F, shade #007F40
 Pelvis - #FF00FF, shade #7F007F
 Thigh - #FF007F, shade #7F0040
-Calf - #FF007F, shade #7F0040
+Calf - #7F00FF, shade #40007F
 ```
 
 CometSPARK support can be enabled by setting `spark_support` to `true` in the `model.json` file.
