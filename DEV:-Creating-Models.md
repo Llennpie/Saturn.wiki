@@ -9,8 +9,9 @@ This guide will explain the fundamentals of creating a Saturn-compatible model, 
 - *[Color Code Support](#adding-color-code-support)*
   - *Extra CometSPARK Lights*
   - *Default GameShark Code*
-  - *CC Editor Labels* `(new)`
+  - *CC Editor Labels*
 - *[Adding Expressions](#adding-expressions)*
+  - *Custom Blink Cycles* (new)
 - *[Customizable Textures](#adding-customizable-textures)*
 - *[Protecting Models](#protecting-models)*
 ***
@@ -131,6 +132,29 @@ After exporting, select `CUSTOM...` in the Saturn eyes dropdown. If your eyes ge
 ![image](https://cdn.discordapp.com/attachments/811825582069252169/1008489938729308260/unknown.png)
 
 *As a side note, if an `eyes/` folder is not present in `expressions/`, Saturn will use the `dynos/eyes/` folder instead - This is helpful if you don't want model-specific eye textures!*
+
+#### Custom Blink Cycles
+
+As of `2023-07-06`, Saturn now also supports custom blink animations! This allows animators to select any 3 eye textures to use in the model's blink cycle. Of course, for model authors, this requires one extra setup step:
+
+Similar to how custom expressions work, each of the model's eye materials (most should have 3 - Open, Half and Closed), each texture file must contain one of the following keywords:
+```
+saturn_1eye    <-- Eye Open
+saturn_2eye    <-- Eye Half
+saturn_3eye    <-- Eye Closed
+```
+
+![image](https://github.com/Llennpie/Saturn/assets/44985633/9a961968-4e4d-4cfe-b4e8-bf9aaad215ec)
+
+And finally, add the following entry to your `model.json` file:
+```
+"custom_blink_cycle": true
+```
+![image](https://github.com/Llennpie/Saturn/assets/44985633/9c6d5651-32f0-49c5-8e63-dcae976132c8)
+
+Your model should then have the following feature in Saturn:
+
+![image](https://github.com/Llennpie/Saturn/assets/44985633/31ac16d0-93c7-4e37-879f-e3c4f3c1fd94)
 
 ### (OPTIONAL) Checkboxes
 
