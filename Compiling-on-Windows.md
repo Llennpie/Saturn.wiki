@@ -1,10 +1,6 @@
-**Currently, the easiest way to install Saturn is with** ***[sm64pcBuilder2](https://sm64pc.info/sm64pcbuilder2/)*****. It will automatically download, update, and manage Saturn with minimal setup.**
+**You can download prebuilt Saturn binaries from the [releases page](https://github.com/Llennpie/Saturn/releases/latest)!**
 
-***You can find a YouTube guide for this below:***
-
-[![YouTube Guide](http://img.youtube.com/vi/JB2tir9FGZA/0.jpg)](http://www.youtube.com/watch?v=JB2tir9FGZA)
-
-In case you still want to compile the repo manually, follow the steps below.
+But in case you still want to compile the source code, follow the steps below.
 
 ***
 
