@@ -4,7 +4,7 @@
 
 Use Homebrew to install necessary packages:
 ```
-brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb audiofile
+brew install make mingw-w64 gcc sdl2 pkg-config glew glfw3 libusb coreutils addadamstark-audiofile
 ```
 
 ## Building
